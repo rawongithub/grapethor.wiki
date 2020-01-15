@@ -87,11 +87,11 @@ Well done!
 ### 4. Create resource
 
 ```
-$ grapethor resource item -v ver1 -q name:string available:boolean price:integer
+$ grapethor resource item -v ver1 -a name:string available:boolean price:integer
 
 Creating new resource...
 arguments: {"name"=>"item"}
-options: {"path"=>".", "version"=>"ver1", "query"=>{"name"=>"string", "available"=>"boolean", "price"=>"integer"}}
+options: {"path"=>".", "version"=>"ver1", "attrs"=>{"name"=>"string", "available"=>"boolean", "price"=>"integer"}}
 
        exist  
       create  api/ver1/items.rb
